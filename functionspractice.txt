@@ -1,0 +1,71 @@
+functions
+
+syntax
+
+function name(parameter which is like variable){
+
+           //printing statement
+           //condition 
+           //loop
+           //while using return statement we should not use printing statement return is to store the variable that is parameter
+}
+name(argument where we give value for variable )
+
+
+
+eg of reuse: 
+function square(number) {
+    return number * number;
+}
+
+console.log("Square of number:- ", square(3));
+
+eg to resuse the above code
+function square (number) {
+        return number*number
+    }
+    console.log("Square of number:- ", square(3));
+
+    function evenumbers(enumbers) {
+        return enumbers%2===0;
+        
+    }
+    console.log("Mod of numbers:- ", evenumbers(1)); //false
+    console.log("Square nos:- ", square(10));
+    
+
+eg of return by saving it as a variable u can save as variable but value is unchanged if we save as function its dynamic
+function isEven(n) {
+    return n % 2 === 0;
+}
+
+let check = isEven;
+
+console.log(check(4)); // true
+console.log(check(7)); // false
+
+using function to call objects
+if ist 1 object we can leave parameter empty
+let obj = {
+    name: "John",
+    age: 25
+};
+
+function userDetails () {
+    console.log(obj.age);
+
+    
+}
+userDetails()
+
+//but if we have 2 or more objects use parameter
+
+function userDetails(user) {
+    console.log(user.age);
+}
+
+let obj1 = { age: 25 };
+let obj2 = { age: 30 };
+
+userDetails(obj1); // 25
+userDetails(obj2); // 30
